@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: google-api-core
-  version: "2.46.0"
+  version: "2.46.1"
 
 recipe:
   name: ${{ name|lower }}-split
@@ -10,7 +10,7 @@ recipe:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name|replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 366e15efcac99677d83dc5f8abc3a533b9e41be771389624e307c44d60819f9b
+  sha256: 38799a020795873a0292d5a0a9d427639f35d817c42e43d67de06c7cfe4b4b4c
 
 build:
   number: 0
